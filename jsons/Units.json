@@ -36,18 +36,6 @@
     ]
   },
   {
-    "name": "Chaos Yerleşimci",
-    "unitType": "Civilian",
-    "uniqueTo": "Chaos",
-    "replaces": "Settler",
-    "movement": 4,
-    "cost": 200,
-    "requiredTech": "Agriculture",
-    "uniques": [
-      "Founds a new city <by consuming this unit>"
-    ]
-  },
-  {
     "name": "LFT Piyade",
     "unitType": "LFT Melee",
     "uniqueTo": "LFT",
