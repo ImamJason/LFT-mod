@@ -157,24 +157,20 @@
     "uniques": [
 
       "[+3 Science] from every specialist [in all cities]",
-      "[+3 Science] per [4] population [in all cities]",
+      "[+1 Science] per [2] population [in all cities]",
       "[+2 Science] from every [Great Improvement]",
-
-      "[+66]% [Science] [in all cities]",      
-      "[-25]% Science cost of researching new Technologies",
-
+      "[+50]% [Science] [in all cities]",      
       "[Great Scientist] is earned [33]% faster",
       "Receive a tech boost when scientific buildings/wonders are built in capital",
+      "[+25]% Production when constructing [Science] buildings [in all cities]",
+	  "[+1 Culture] from every [Jungle] tile [in all cities]",
+      "[+1 Culture] from every [Forest] tile [in all cities]",
 
-      "[+30]% Production when constructing [Science] buildings [in all cities]",
-
-      "[-20]% Strength <for [Military] units>",
+      "[-15]% Strength <for [Military] units>",
       "[-10]% Strength <vs [Barbarians]>",
       "Earn [100]% of killed [Barbarians] unit's [Strength] as [Science]",
-      "[+33]% Strength <when defending>",  
-   
+      "[+25]% Strength <when defending>",     
       "[-15]% Strength <vs cities> <when attacking>",
-      "[-3 Science] [in all cities] <before discovering [Masonry]>",
       "[-50]% [Faith] [in all cities]"
     ],
 
